@@ -1,0 +1,43 @@
+{
+  "validation_type": "manual_spot_check",
+  "sample_size": 5,
+  "sample_ids": [
+    "conv_01",
+    "conv_05",
+    "conv_06",
+    "conv_16",
+    "conv_12"
+  ],
+  "accuracy_by_dimension": {
+    "primary_issue_category": {
+      "correct": 5,
+      "total": 5
+    },
+    "is_resolved": {
+      "correct": 5,
+      "total": 5
+    },
+    "resolution_status": {
+      "correct": 3,
+      "total": 5
+    },
+    "initial_sentiment": {
+      "correct": 5,
+      "total": 5
+    },
+    "final_sentiment": {
+      "correct": 4,
+      "total": 5
+    },
+    "user_satisfaction": {
+      "correct": 5,
+      "total": 5
+    },
+    "risk_level": {
+      "correct": 5,
+      "total": 5
+    }
+  },
+  "overall_accuracy": 91.42857142857143,
+  "notes": "基于规则模拟人工验证，实际使用时应由人工逐条检查"
+}
